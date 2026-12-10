@@ -26,7 +26,7 @@ Loading: [ PROGRESS ██████████] 99.99%
 
 <p align="center">
   <!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
-  <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=Aimony&theme=github-compact&hide_border=true&area=true" />
+  <img width="800" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Aimony&theme=github-compact&hide_border=true&area=true" />
 </p>
 
 <!-- https://github.com/tandpfun/skill-icons -->
