@@ -29,13 +29,47 @@ Loading: [ PROGRESS ██████████] 99.99%
   <img width="800" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Aimony&theme=github-compact&hide_border=true&area=true" />
 </p>
 
+<!-- https://github.com/lobehub/lobe-icons -->
+<p align="left">
+  <img width="48" height="48" alt="Claude" src="./icon/claude.webp" />
+  <img width="48" height="48" alt="GPT (OpenAI)" src="./icon/openai.webp" />
+  <img width="48" height="48" alt="Gemini" src="./icon/gemini.webp" />
+  <img width="48" height="48" alt="Kimi" src="./icon/kimi.webp" />
+  <img width="48" height="48" alt="DeepSeek" src="./icon/deepseek.webp" />
+  <img width="48" height="48" alt="GLM (Z.ai)" src="./icon/zai.webp" />
+  <img width="48" height="48" alt="MiniMax" src="./icon/minimax.webp" />
+  <img width="48" height="48" alt="Qwen" src="./icon/qwen.webp" />
+  <img width="48" height="48" alt="HY (Tencent Hunyuan)" src="./icon/hunyuan.webp" />
+</p>
+
 <!-- https://github.com/tandpfun/skill-icons -->
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=javascript&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=python&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=java&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=c&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=typescript&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=bash&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=go&theme=light" />
+  <img src="https://skillicons.dev/icons?i=cpp&theme=light" />
+  <img src="https://skillicons.dev/icons?i=javascript&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python&theme=light" />
+  <img src="https://skillicons.dev/icons?i=java&theme=light" />
+  <img src="https://skillicons.dev/icons?i=c&theme=light" />
+  <img src="https://skillicons.dev/icons?i=typescript&theme=light" />
+  <img src="https://skillicons.dev/icons?i=bash&theme=light" />
+  <img src="https://skillicons.dev/icons?i=go&theme=light" />
+  <img src="https://skillicons.dev/icons?i=rust&theme=light" />
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=spring&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vue,react&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mysql,redis,postgres&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=docker,nginx,github&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vscode,idea,neovim&theme=light" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=linux,windows&theme=light" />
+  <img src="https://skillicons.dev/icons?i=spring&theme=light" />
+  <img src="https://skillicons.dev/icons?i=vue&theme=light" />
+  <img src="https://skillicons.dev/icons?i=react&theme=light" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=light" />
+  <img src="https://skillicons.dev/icons?i=redis&theme=light" />
+  <img src="https://skillicons.dev/icons?i=postgres&theme=light" />
+  <img src="https://skillicons.dev/icons?i=docker&theme=light" />
+  <img src="https://skillicons.dev/icons?i=nginx&theme=light" />
+  <img src="https://skillicons.dev/icons?i=github&theme=light" />
+  <img src="https://skillicons.dev/icons?i=vscode&theme=light" />
+  <img src="https://skillicons.dev/icons?i=idea&theme=light" />
+  <img src="https://skillicons.dev/icons?i=neovim&theme=light" />
+  <img src="https://skillicons.dev/icons?i=linux&theme=light" />
+  <img src="https://skillicons.dev/icons?i=windows&theme=light" />
 </p>
 
 <img align=left src='https://github.githubassets.com/images/mona-whisper.gif' width="180"/>
